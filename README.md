@@ -1,21 +1,15 @@
 # PatentsView Analyzer
 
-Patent data analysis and visualization tools for PatentsView API.
+This repository outlines a proposed analysis tool for PatentsView patent
+data. The current checkout contains this project description only. There is
+no application, API client, installation procedure or test suite here yet.
 
-## Overview
+## Proposed capabilities
 
-This project provides tools for analyzing patent data from the PatentsView API, including examiner analysis, patent classification, and data visualization capabilities.
-
-## Features
-
-- Patent data retrieval from PatentsView API
-- Patent examiner analysis and relationships
-- Data visualization and reporting
-- Patent classification analysis
-
-## Getting Started
-
-This project is currently being developed. Check back for updates and implementation details.
+- Retrieve patent records from PatentsView.
+- Examine relationships between patents and examiners.
+- Analyze patent classifications.
+- Visualize results and produce reports.
 
 ## License
 
